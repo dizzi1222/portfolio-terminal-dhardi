@@ -231,7 +231,7 @@ The app includes an automatic budget calculation system, currency conversion and
 
 The responsive design ensures an optimal experience on both desktop and mobile devices. The clean and organized interface facilitates navigation between the different sections of the application.`,
     tags: ['JavaScript', 'HTML', 'CSS', 'TypeScript', 'Tailwind', 'Docker'],
-    code: 'https://github.com/dhardi007/PCE-Agencia',
+    code: 'https://github.com/dizzi1222/PCE-Agencia',
     live: 'https://pce-agencia.vercel.app/',
     image: '/projects/pce-agencia.png',
     status: 'Completado',
